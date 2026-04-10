@@ -32,5 +32,3 @@ targets:
           - UIInterfaceOrientationLandscapeRight
     entitlements:
       path: Harmoniq/Harmoniq.entitlements
-      properties:
-        com.apple.developer.musickit: true
